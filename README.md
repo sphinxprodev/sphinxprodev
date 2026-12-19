@@ -1,60 +1,19 @@
-# Hi, I'm Sphinx
+# Hi, I’m Sphinx
 
-### Firmware & Embedded Systems Engineer | IoT · Edge AI · Cloud Integration
+I build connected products. My work includes vehicle tracking, a Raspberry Pi dashboard for monitoring battery health, and telemetry pipelines for equipment in production.
 
-I build connected products from the device up — **embedded firmware, reliable connectivity, on-device intelligence, cloud pipelines, and practical dashboards**.
+A battery dashboard is a good example of how I think about platform design. If it shows **82%**, is that a current reading or the last one before the device went offline? I’d make the age of the reading visible by default and let the team running the equipment decide when to raise an alert.
 
-My focus is turning hardware prototypes into maintainable systems that work beyond the lab.
+## Industrial IoT platform strategy
 
-## What I Work On
+In my independent [FlowFuse proposal](https://github.com/sphinxprodev/flowfuse-platform-proposal), I explore how manufacturers can reuse a Node-RED application across plants. I’d start by making the checks that caught mistakes at one site available to the next.
 
-- **Firmware & embedded systems:** ESP32, STM32, Raspberry Pi, Embedded C/C++, FreeRTOS, and peripheral integration.
-- **Connectivity & IoT:** Wi-Fi, Bluetooth LE, LoRa/LoRaWAN, MQTT, and resilient device communication.
-- **Edge AI:** TinyML, on-device inference, and sensor fusion for resource-constrained hardware.
-- **Cloud & telemetry:** AWS IoT Core, MQTT brokers, Node-RED, InfluxDB, and PostgreSQL.
-- **Applications & visualization:** Grafana, ThingsBoard, React, Next.js, and Node.js.
+Take two machines with swapped IDs. The downtime report still adds up, but maintenance goes to the wrong machine. I scoped a read-only check to catch that error before deployment. I’d expand the pilot only if engineers cut their median review time in half, caught every test swap, and used the check again without help.
 
-## From Device to Dashboard
+[Strategy (PDF)](https://github.com/sphinxprodev/flowfuse-platform-proposal/blob/main/FlowFuse-Platform-Strategy.pdf) · [Engineering issue](https://github.com/sphinxprodev/flowfuse-platform-proposal/issues/1) · [How I approached the problem](https://github.com/sphinxprodev/flowfuse-platform-proposal/blob/main/FlowFuse-Approach.md)
 
-```text
-Sensors & Peripherals
-        ↓
-Embedded Firmware / FreeRTOS  ←→  Edge AI
-        ↓
-Wi-Fi / BLE / LoRa / MQTT
-        ↓
-Cloud Services & Data Pipelines
-        ↓
-InfluxDB / PostgreSQL
-        ↓
-Dashboards, Alerts & Applications
-```
+## Engineering background
 
-I care about the details that make an embedded product dependable: thoughtful architecture, error recovery, reconnect behavior, OTA updates, and documentation that makes future maintenance easier.
-
-## Selected Work
-
-- **Vehicle tracking & battery monitoring** — Real-time location and battery-health visibility.
-- **Raspberry Pi battery dashboard** — Monitoring and visualization for battery management.
-- **IoT automation applications** — Web interfaces integrated with connected devices and workflows.
-- **Production telemetry pipelines** — Time-series monitoring with InfluxDB and Grafana.
-
-## Technical Toolkit
-
-| Area | Technologies |
-| --- | --- |
-| Firmware | C, C++, ESP32, STM32, Arduino, Raspberry Pi, FreeRTOS |
-| Hardware interfaces | UART, SPI, I²C, CAN bus, RS485 |
-| Connectivity | Wi-Fi, BLE, LoRa/LoRaWAN, MQTT |
-| Edge intelligence | Python, TinyML, on-device inference, sensor fusion |
-| Cloud & backend | AWS IoT Core, Node.js, REST APIs, Mosquitto, EMQX, Node-RED |
-| Data & visualization | InfluxDB, PostgreSQL, Grafana, ThingsBoard |
-| Web applications | React, Next.js, Vue, Django |
-
-## Connect
-
-Interested in embedded systems, IoT platforms, or edge AI? I'm always glad to discuss interesting engineering problems.
-
-[Portfolio](https://example.com) · [LinkedIn](https://www.linkedin.com/in/your-profile/) · [Email](mailto:you@example.com)
-
-<!-- Replace the name and contact links above with your own details. -->
+- **Industrial data and automation** · Node-RED, MQTT, AWS IoT Core, InfluxDB, PostgreSQL, Grafana
+- **Firmware and connectivity** · C/C++, FreeRTOS, ESP32, STM32, CAN bus, RS485, LoRaWAN
+- **Edge AI** · Python, TinyML, sensor fusion, on-device inference
