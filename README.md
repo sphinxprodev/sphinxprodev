@@ -1,4 +1,4 @@
-# Hi, I'm Oscar
+# Hi, I'm Sphinx
 
 ### Firmware & Embedded Systems Engineer | IoT · Edge AI · Cloud Integration
 
