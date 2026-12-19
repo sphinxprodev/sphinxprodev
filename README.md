@@ -1,19 +1,21 @@
 # Hi, I’m Sphinx
 
-I build connected products. My work includes vehicle tracking, a Raspberry Pi dashboard for monitoring battery health, and telemetry pipelines for equipment in production.
+I’m a product engineer with a background in embedded systems. I build connected products, from the firmware that collects sensor data to the web applications people use to monitor equipment.
 
-A battery dashboard is a good example of how I think about platform design. If it shows **82%**, is that a current reading or the last one before the device went offline? I’d make the age of the reading visible by default and let the team running the equipment decide when to raise an alert.
+## What I’ve built
 
-## Industrial IoT platform strategy
+- **Vehicle tracking and battery monitoring.** I built tools for tracking vehicle location and battery health, including a Raspberry Pi dashboard.
+- **Production telemetry.** I used InfluxDB to store equipment readings and Grafana to make trends easier to spot.
+- **Device automation.** I built web interfaces for connected devices and automation workflows.
 
-In my independent [FlowFuse proposal](https://github.com/sphinxprodev/flowfuse-platform-proposal), I explore how manufacturers can reuse a Node-RED application across plants. I’d start by making the checks that caught mistakes at one site available to the next.
+## How I work
 
-Take two machines with swapped IDs. The downtime report still adds up, but maintenance goes to the wrong machine. I scoped a read-only check to catch that error before deployment. I’d expand the pilot only if engineers cut their median review time in half, caught every test swap, and used the check again without help.
+I start with the decision a user needs to make. On a tracking screen, the time of the last update can matter as much as the location itself. That detail affects how the device timestamps a reading, how the service handles delayed messages, and what the user sees when a connection drops.
 
-[Strategy (PDF)](https://github.com/sphinxprodev/flowfuse-platform-proposal/blob/main/FlowFuse-Platform-Strategy.pdf) · [Engineering issue](https://github.com/sphinxprodev/flowfuse-platform-proposal/issues/1) · [How I approached the problem](https://github.com/sphinxprodev/flowfuse-platform-proposal/blob/main/FlowFuse-Approach.md)
+I keep the first release small enough to test with real hardware. Before rollout, I pay particular attention to reconnect behavior, failed updates, and how someone supporting the product will diagnose a problem in the field.
 
-## Engineering background
+## Technical expertise
 
-- **Industrial data and automation** · Node-RED, MQTT, AWS IoT Core, InfluxDB, PostgreSQL, Grafana
-- **Firmware and connectivity** · C/C++, FreeRTOS, ESP32, STM32, CAN bus, RS485, LoRaWAN
-- **Edge AI** · Python, TinyML, sensor fusion, on-device inference
+- **Embedded systems** · C/C++, FreeRTOS, ESP32, STM32, Raspberry Pi
+- **Connectivity and edge AI** · MQTT, Bluetooth LE, LoRaWAN, CAN bus, TinyML
+- **Cloud and applications** · AWS IoT Core, Node.js, PostgreSQL, InfluxDB, Grafana, React
